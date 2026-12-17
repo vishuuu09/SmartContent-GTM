@@ -1,0 +1,37 @@
+{
+  "brand_name": "Example Enterprise Brand",
+  "voice": {
+    "tone": "confident, clear, human, professional",
+    "person": "first-person plural (we/our) preferred",
+    "rules": [
+      "Prefer active voice over passive voice",
+      "Avoid buzzwords and vague jargon",
+      "Keep sentences under 25 words on average",
+      "No exaggerated or unverifiable claims (e.g., 'best in the world', 'guaranteed')",
+      "Use inclusive, bias-free language"
+    ]
+  },
+  "banned_terms": [
+    {"term": "world-class", "reason": "Vague superlative — use specific evidence instead", "severity": "high"},
+    {"term": "cutting-edge", "reason": "Overused buzzword — describe the actual capability", "severity": "medium"},
+    {"term": "synergy", "reason": "Corporate jargon — describe the concrete outcome", "severity": "medium"},
+    {"term": "leverage", "as_instead": "use", "reason": "Jargon when used as a verb for 'use'", "severity": "low"},
+    {"term": "best-in-class", "reason": "Unverifiable claim", "severity": "high"},
+    {"term": "revolutionary", "reason": "Overused superlative", "severity": "medium"},
+    {"term": "game-changer", "reason": "Cliche", "severity": "medium"},
+    {"term": "seamless", "reason": "Overused marketing filler — describe what is actually easy", "severity": "low"}
+  ],
+  "required_disclaimers": {
+    "performance_claims": "Any percentage/statistic claim must have a source or 'results may vary' note"
+  },
+  "readability": {
+    "max_avg_sentence_length": 25,
+    "max_paragraph_sentences": 5,
+    "min_font_hint": "12pt equivalent"
+  },
+  "seo": {
+    "title_max_length": 60,
+    "meta_description_max_length": 155,
+    "min_keywords_in_first_100_words": 1
+  }
+}

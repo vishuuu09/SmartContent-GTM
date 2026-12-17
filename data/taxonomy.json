@@ -1,0 +1,52 @@
+{
+  "content_types": [
+    "blog-post",
+    "case-study",
+    "whitepaper",
+    "infographic",
+    "video",
+    "webinar",
+    "email-campaign",
+    "social-post",
+    "press-release",
+    "landing-page"
+  ],
+  "industries": [
+    "financial-services",
+    "healthcare",
+    "technology",
+    "consumer",
+    "energy",
+    "government",
+    "manufacturing",
+    "private-equity"
+  ],
+  "funnel_stage": [
+    "awareness",
+    "consideration",
+    "decision"
+  ],
+  "buyer_persona": [
+    "c-suite",
+    "it-director",
+    "finance-leader",
+    "hr-leader",
+    "operations-leader",
+    "marketing-leader",
+    "risk-compliance-leader"
+  ],
+  "service_line": [
+    "consulting",
+    "advisory",
+    "transactions",
+    "tax",
+    "managed-services"
+  ],
+  "campaign": [
+    "demand-generation",
+    "thought-leadership",
+    "product-launch",
+    "event-promotion",
+    "client-retention"
+  ]
+}
